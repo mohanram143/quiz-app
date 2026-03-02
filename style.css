@@ -1,0 +1,100 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:border-box;
+}
+body{
+     background-color: black;
+}
+
+
+div#container{
+    height: 400px;
+    width: 400px;
+    background: linear-gradient(skyblue);
+    color: white;
+    display: block;
+    border-radius: 10px;
+}
+div#container h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-bottom: 5px solid white;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+button#nextBtn{
+    margin-left: 178px;
+    margin-top: 10px;
+    height: 28px;
+    width: 50px;
+}
+h2#quizQuestion{
+    margin-bottom: 10px;
+    color: red;
+    margin-left: 10px;
+}
+button#optionBtn{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+}
+div#quiz\container{
+  background: blue;
+}
+
+
+div#answeBtn{
+        background-color: blue;
+}
+div#container div#quiz\container{
+        background: skyblue;
+}
+
+/* next button */
+button#nextBtn{
+    background: indigo;
+    color: wheat;
+    height: 35px;
+    border-radius: 10px;
+    display: none;
+}
+div#answerBtn{
+        display: grid;
+        
+}
+div#answerBtn button.btn{
+    height: 30px;
+    margin: 10px;
+    /* background-color: rgb(209, 120, 120); */
+    /* color: white; */
+}
+
+button.btn.correct{
+        background:green;
+}
+button.btn.incorrect{
+    background: red;
+}
+div#answerBtn button#optionBtn{
+    background: black;
+    color: white;
+    transition: 0.3s;
+}
+.btn:hover:not([disabled])  {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+
+}
+.btn:disabled{
+    cursor: pointer;
+}
